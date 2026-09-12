@@ -1,0 +1,166 @@
+MEETING TRANSCRIPT - Project 8 (Vigorous Physical Activity)
+========================================================================
+
+[00:00:00] PROF    | Uh okay. So the idea is that uh and I sent you so on the on the link there is two things. One is that paper and other is uh my own paper, which has similar mathematics. So uh first thing we need to do is oh, sorry. 'Kay First. thing we need to do is to kind of uh
+
+[00:00:30] PROF    | remember we started in the class with this invariance. So in this case uh we so suppose we have we start physical activity at some point, right? So since we started at that point, we can no longer talk about the shift because we have a fixed starting point here. But we can still talk about scale invariance. So the question first question is so what do we do? We
+
+[00:01:00] PROF    | not apply kind of infinite uh potential. Uh we need to kind of it it's fixed in time. We have only fixed uh ability to go to the gym and do some physical activity. So the question is which what we need is to describe like a schedule how, we distribute this physical activity over time.
+
+[00:01:30] PROF    | And uh the first question is how can we describe invariant activities scale, invariant activities?
+
+[00:01:42] STUDENT | Yes.
+
+[00:01:43] PROF    | So what does it mean scale, invariant? It means so what we want is we want a function that is based on the time describes the level of physical activity at this moment T So. uh
+
+[00:02:00] PROF    | what does it mean in variant? It means it shouldn't change if we rescale uh the values. So if instead of like hours we consider half hour periods or something, we should have the same dependence. Maybe the overall intensity is different. So we get the formula like this, right? So F of lambda_T_ which corresponds to the
+
+[00:02:30] PROF    | change of the scale is the same of F of T but maybe with some coefficient depending on that.
+
+[00:02:37] PROF    | Okay. So now this is something that if uh if we just consider normal functions then what we will get is that the only solution to this equation is uh our power power functions let me explain. So what we can do.
+
+[00:03:07] PROF    | And a smooth differential. So you may remember may not, but we'll we'll go through it again and again. Uh what if we differentiate both sides with respect to London?
+
+[00:03:26] PROF    | It's just mathematical trick. So to the r uh you may remember the chain rule.
+
+[00:03:34] PROF    | You may not remember the chain rule. Chain rule is the following. If you have F of G of X derivative, if F prime of G of X times G prime of X you probably had that in cultures.
+
+[00:03:48] STUDENT | Mm-hmm. Yeah, I think it's in there in a while, but yeah.
+
+[00:03:52] PROF    | Yeah, yeah. So in this case this internal function is lambda times T. What's the derivative of lambda times T with respect to lambda?
+
+[00:04:01] PROF    | What's the derivative of two X with respect to X?
+
+[00:04:05] STUDENT | Two. Two. Yeah, which way goes?
+
+[00:04:08] STUDENT | Two.
+
+[00:04:10] PROF    | Okay, so that way. Two.
+
+[00:04:11] PROF    | Right. So the derivative is equal to T. So T times derivative of lambda T is equal to derivative of C. I'll give you this sheet of paper. Times F of T. Okay? Kind of clear? You may have to re refresh on the derivatives.
+
+[00:04:34] PROF    | Now we plug in lambda equals to one. What do we get? T times F prime of T equals to some constant times F right? So what is this derivative? T times DF_ over DT_ is equal to C times F. Do you remember this notation for the derivative right? Because derivative is the ratio of small changes in Y to small changes in X.
+
+[00:05:04] PROF    | And now we can change uh you you remember how you solve equations starting from algebra. What do you do? You move all terms con con uh containing unknown to one side, all the constants to another side. So we do the same thing here, but here we cannot move by subtraction. We need to move by division. So let's move all terms containing F to the left-hand side. So what does it mean? Here we have F. So we divide both sides by F. So we have DF_ over F. And here we have C
+
+[00:05:34] PROF    | we move all the terms here, so we multiply by DT_ and divide by T.
+
+[00:05:42] PROF    | Okay? And then we integrate Who. remembers what's the integral of DT_ over two?
+
+[00:05:51] STUDENT | I don't remember it.
+
+[00:05:53] PROF    | Okay, what's the derivative of the logarithm?
+
+[00:05:58] PROF    | Okay, it's one over X. So the integral therefore is logarithm. So logarithm of F is equal to C times logarithm of T plus some constant.
+
+[00:06:09] PROF    | 'Kay?
+
+[00:06:13] PROF    | So, how do we get from logarithm to the number? Logarithm is the inverse function to what?
+
+[00:06:20] STUDENT | To uh exponent.
+
+[00:06:23] PROF    | To exponent, right? So E to the power logarithm of F is equal to E to the power C logarithm of T plus C zero. And you may remember E to the power B plus C is equal to what?
+
+[00:06:36] STUDENT | E to the power B plus C.
+
+[00:06:38] PROF    | So what does it mean in these? A repeated B times and then a A repeated C times. So overall how many times?
+
+[00:06:52] STUDENT | I'm sorry?
+
+[00:06:54] PROF    | So what does it mean A to the power B? Okay.
+
+[00:07:00] STUDENT | A to the B.
+
+[00:07:04] PROF    | A to the power B. What does it mean? It means A multiplied by itself B times. What does it mean A to the power C? A multiplied by itself C times. So overall how many times? B plus C So. that's the formula. Remember? So and
+
+[00:07:22] PROF    | B times B to the power C which means what? We have A to the power B repeated, how many times? C times. And here we have A repeated B times, then again A repeated B times and overall we have it repeated C times. So how many times total?
+
+[00:07:46] STUDENT | C times.
+
+[00:07:50] PROF    | We have five students, each of them has four candidates. How many candidates the students have total? So if you have B times C right?
+
+[00:08:00] STUDENT | Yeah.
+
+[00:08:03] PROF    | So we have here
+
+[00:08:08] PROF    | A to the power. So what is it? E to the power C times logarithm of T plus E uh times whatever, E to the power. C zero, right, it's some constant. And this is what E to the power logarithm of T to the power C. So it's what is E to the power logarithm. Since it's an inverse function it's simply T back i E T to the power C. So we have a power. The problem with the power law is we wanted some limited time
+
+[00:08:38] PROF    | but this function is either increasing going to this point or decreasing, but it never bound it, never limit it in time.
+
+[00:08:49] PROF    | And so if you look attentively to what is written there, to the proof, so the only way to do it is to consider the case when the function well, we can have slightly different approach here, so try to look at this proof and try to understand it here. So not uh so the only way is like so this function is not real function, it's just concentrated on one point. Or if we talk about the overall uh
+
+[00:09:19] PROF    | bas uh maybe it's better to consider instead of the intensity the, overall amount of exercise that you do by time t.
+
+[00:09:30] PROF    | So mathematics is all here, all you need to do is to understand and and do it.
+
+[00:09:38] PROF    | Anyway?
+
+[00:09:40] PROF    | It's a different problem. Here we're talking about radioactive uh uh radio therapy and detecting the people. Here we have exercise, but mathematics is exactly the same. If we have scale and variance, then we should have like uh uh understanding why it is optimal, why it is the best. And we will be talking about relation between optimality and uh the
+
+[00:10:08] PROF    | and then variance later, but here already is uh the whole proof here.
+
+[00:10:14] PROF    | 'Kay.
+
+[00:10:20] PROF    | Did you try to to see this to understand it? Is it clear or uh clear?
+
+[00:10:34] PROF    | Yes yes, it's it's complicated, right. But all I care about is the the result of inclusion. So why don't we do this. Uh you can look at this paper, maybe try to modify it.
+
+[00:10:48] STUDENT | Me too.
+
+[00:10:48] PROF    | Okay. So uh any of you know LaTeX? LaTeX?
+
+[00:10:57] STUDENT | Uh LaTeX? I don't know.
+
+[00:11:00] PROF    | Okay okay, But. at least you know that there is a disease. Okay. So let me do what? I will look at this paper and see where I have it and I'll send you both. It's very straightforward. You can use something else, but I think this is the easiest thing. Okay. Alright. Thank you very much. Okay, put put put put put.
+
+[00:12:30] PROF    | I know who will be the person I contact from your group. It's like when I had military training in Russia. We were learning, in case of chemical weapons, everybody puts on the protective suits. The question: how do we know who is the commanding officer if everybody is wearing the same protective suit?   <-- recovered from 2nd pass
+
+[00:13:00] PROF    | protective suit. It's not like they have special protective suits for surgeons and for officers. The answer is very simple. Whoever gives you the command, he is your commanding officer. So whoever sent a email on behalf of you, which is an Ali, hey hey hey, I will now give you an email. I'll print it out.
+
+[00:13:30] PROF    | Okay. I'll print three copies and I will also send you the original and I will explain what I have in mind.
+
+[00:13:58] PROF    | Okay. Thank you.
+
+[00:13:59] PROF    | Okay, that's a good idea.
+
+[00:14:07] PROF    | That's a good idea.
+
+[00:16:27] PROF    | So I think I'll hit the focus on the printer. It's bright black.
+
+[00:19:27] PROF    | Okay. So uh thank you. So let me so let's let's compare. So this is the logic version, right? And so
+
+[00:19:57] PROF    | uh free box you can ignore all this use package, document style, so it has here, you can document title. And it makes a title. Author. Uh abstract. Well author comes here, this is author. Then abstract. And the abstract is formatted like that. Then we have the title of the section, just go to the next page.
+
+[00:20:27] PROF    | So backslash is instructions. And whatever is in curly brackets. So w you have a section whose name is formulation of the problem. Here it is BF_ means bold face. So you see it's bold. It's a subsection. Mid skip. Uh it's medium skip. So medium sized skip. And then comes the formula. All the formulas come from with uh dollar sign Dollar. sign is used.
+
+[00:20:57] PROF    | Yeah well, okay, definition. Well for example here definition. And this is in EM_ means emphasize. So it's a different font.
+
+[00:21:07] STUDENT | Oh it's like the the italic.
+
+[00:21:09] PROF    | yeah, it's whatever it is that it's so A sim B sim is the similarity this time.
+
+[00:21:18] STUDENT | Mm okay.
+
+[00:21:19] PROF    | and and so on. So this is CDART multiplication. So it's a very straightforward language invented by Donald Knuth, who's a famous computer scientist who wanted to make sure that she's paper. Then there's references again to the blog references. So mm so again, you you don't need to do it in logic, but it why not, if if it's easier. Because this this way you can just copy and paste what is going to pass and modify. So my suggestion is again, in my experience, if you
+
+[00:21:49] PROF    | doing it right now or at least this week you still remember if you s delay you'll forget. Nothing wrong with forgetting but you'll save time if it starts doing it really. So the earlier the better Ideally. no later than next week send me whatever you have I. mean you don't need to write down but, that's it.
+
+[00:22:18] PROF    | transcript of what I said. Just to make sure that if you get lost so I understand what I had in mind. Two is, your version which is edited to make sure that it is uh kind of readable and understandable.
+
+[00:22:39] STUDENT | You said by next week or just like any time next week?
+
+[00:22:43] PROF    | I mean this week. By next week this week yeah, yeah, yeah That. is what I'm saying. So again, the the reason is that the longer you delay the, more you forget the, more difficult it will be to write it down. If you have a lecture and you kind of
+
+[00:23:05] PROF    | refresh yourself immediately after that, it's easy if you do it a week later.
+
+[00:23:11] PROF    | Well I cannot show you now because the only note I have I I have these notes in my pocket but this I wrote this morning so I still remember everything but, i if you look at something that I wrote a week ago I don't remember what exactly I had in mind.
+
+[00:23:27] STUDENT | Definitely.
+
+[00:23:28] PROF    | So looks like you have the same experience. Okay thank you very much and thanks for coming and uh day when you put less less rest and often don't forget to check.
+
+[00:23:58] PROF    | Saturday night lots, of celebrations. Sunday night not so much Mm-hmm. Right, but this Sunday night?
+
+[00:24:06] PROF    | It's just the second Saturday. Exactly yes, yes, yes, yes, yes. Okay okay, thank you very much. So I'll see you on Wednesday in class. Yeah, see you in class.
+
+[00:24:17] PROF    | If you have questions or if you have some suggestions by all means.

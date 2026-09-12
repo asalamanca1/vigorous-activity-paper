@@ -17,11 +17,18 @@ concentrate the whole amount as early as possible — matching the finding that
 short bursts of vigorous activity outperform the same amount spread evenly.
 
 ## Files
-- `tr22-68.tex` — the working file (compiles with the standard `article` class)
-- `tr22-68.tex.bak` — pristine original, Springer `svmult` class
+- `tr22-68.tex` — paper source, as received from Prof. Kreinovich
 - `tr22-68.pdf` — compiled original
+- `Project8VigorousPhysicalActivity.pdf` — the source study (*European Heart Journal*)
+- `Project8VigorousPhysicalActivityShort.pdf` — news summary of that study
+- `transcripts/` — meeting transcripts
 
 ## Building
+`tr22-68.tex` uses `\documentclass[graybox]{svmult}`. **`svmult.cls` ships only in
+Springer's author package** — it is in no TeX distribution and is not on Overleaf.
+To compile you need either that class file, or to swap the preamble to the
+standard `article` class.
+
 ```
 pdflatex tr22-68.tex
 ```

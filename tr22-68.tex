@@ -8,8 +8,7 @@
 
 
 % RECOMMENDED %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[graybox]{svmult}
 
 % choose options for [] as required from the list
 % in the Reference Guide
@@ -33,25 +32,6 @@
                        % please use the style svind.ist with
                        % your makeindex program
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% svmult compatibility shim: lets this file compile with the standard
-% "article" class (svmult.cls is Springer-only and is not installed on Overleaf).
-% Nothing below the shim had to change.
-\makeatletter
-\let\sv@title\title                       % \title*{...} == \title{...}
-\renewcommand\title{\@ifstar\sv@title\sv@title}
-\def\@institute{}
-\newcommand\institute[1]{\gdef\@institute{#1}}
-\newcommand\at{, }                        % separates name from affiliation
-\providecommand\email[1]{\texttt{#1}}
-\let\sv@maketitle\maketitle               % print affiliations under the title
-\renewcommand\maketitle{\sv@maketitle
-  \begingroup\renewcommand\and{\par\smallskip}%
-  \begin{center}\footnotesize\@institute\end{center}\endgroup}
-\newcommand\sv@abstract[1]{\begin{quotation}\noindent\textbf{Abstract}\ #1\end{quotation}}
-\renewcommand\abstract{\@ifstar\@gobble\sv@abstract}  % \abstract*{...} is dropped
-\makeatother
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \sloppy
 \begin{document}
