@@ -30,8 +30,7 @@ not its intensity.
 The mathematics is unchanged. The conclusion becomes: concentrate the activity
 rather than spreading it evenly — which matches the finding that a few minutes of
 daily vigorous activity lowered the risk of dementia by 63%, type 2 diabetes by 60%,
-and early death by 46%, across nearly 100,000 people over seven years
-(*European Heart Journal*).
+and early death by 46%, across nearly 100,000 people over seven years.
 
 ## Contents
 
@@ -43,22 +42,37 @@ and early death by 46%, across nearly 100,000 people over seven years
 | `Project8VigorousPhysicalActivityShort.pdf` | news summary of that study |
 | `transcripts/` | meeting transcripts |
 
-## Building
 
-`tr22-68.tex` uses `\documentclass[graybox]{svmult}`. `svmult.cls` ships only in
-Springer's author package — it is in no TeX distribution, and not on Overleaf.
-To build, either install that class file or switch the preamble to `article`.
+## Conventions
+
+Never commit directly to `main`. The paper is a single 250-line file, so two people
+editing it at once will conflict — branches keep that manageable.
+
+**One branch per section**, named for the section it touches:
 
 ```
-pdflatex tr22-68.tex
+sec1-formulation       §1 Formulation of the Problem
+sec2-definitions       precise formulation, Definitions 1-2
+sec2-invariance        natural invariance, Definition 3
+sec2-proof             Proposition, proof, discussion
+frontmatter            title, authors, acknowledgments, bibliography
 ```
 
-## Status
+**Starting work:**
 
-- [ ] §1 Formulation of the Problem
-- [ ] §2 precise formulation, Definitions 1–2
-- [ ] §2 natural invariance, Definition 3
-- [ ] Proposition, proof, discussion
-- [ ] Title, authors, acknowledgments
-- [ ] Bibliography
-- [ ] Final read-through
+```bash
+git checkout main
+git pull
+git checkout -b sec1-formulation
+```
+
+**Finishing:** push the branch, open a pull request, and let someone else read it
+before merging. Merge one branch at a time — parallel merges into the same file are
+where the conflicts come from.
+
+```bash
+git push -u origin sec1-formulation
+```
+
+If a merge conflict does appear, take it to the group chat rather than resolving it
+alone. In a LaTeX file it is easy to silently drop a paragraph.
