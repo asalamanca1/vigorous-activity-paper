@@ -43,6 +43,10 @@ and early death by 46%, across nearly 100,000 people over seven years.
 | `transcripts/` | meeting transcripts |
 
 
+## Setup
+
+See [SETUP.md](SETUP.md) for installing TeX and building the paper.
+
 ## Conventions
 
 - Don't commit to `main` — always work on a branch
