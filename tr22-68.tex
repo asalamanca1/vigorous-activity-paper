@@ -8,14 +8,15 @@
 
 
 % RECOMMENDED %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\documentclass[graybox]{svmult}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
 
 % choose options for [] as required from the list
 % in the Reference Guide
 
 \usepackage{mathptmx}       % selects Times Roman as basic font
 \usepackage{helvet}         % selects Helvetica as sans-serif font
-\usepackage{courier}        % selects Courier as typewriter font
+%\usepackage{courier}       % Courier fonts not installed; using default typewriter
 \usepackage{type1cm}        % activate if the above 3 fonts are
                             % not available on your system
 %
@@ -33,6 +34,22 @@
                        % your makeindex program
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% svmult compatibility shim: lets this file compile with the standard
+% "article" class (svmult.cls is Springer-only and is not installed).
+\makeatletter
+\let\sv@title\title                       % \title*{...} == \title{...}
+\renewcommand\title{\@ifstar\sv@title\sv@title}
+\def\@institute{}
+\newcommand\institute[1]{\gdef\@institute{#1}}
+\newcommand\at{, }                        % separates name from affiliation
+\providecommand\email[1]{\texttt{#1}}
+\let\sv@maketitle\maketitle               % print affiliations under the title
+\renewcommand\maketitle{\sv@maketitle
+  \begingroup\def\and{\par\smallskip}%
+  \begin{center}\footnotesize\@institute\end{center}\endgroup}
+\newcommand\sv@abstract[1]{\begin{quotation}\noindent\textbf{Abstract}\ #1\end{quotation}}
+\renewcommand\abstract{\@ifstar\@gobble\sv@abstract}  % \abstract*{...} is dropped
+\makeatother
 \sloppy
 \begin{document}
 
@@ -97,16 +114,15 @@ a possible explanation for the success of FLASH radiotherapy.
 \section{Our Explanation}
 
 \noindent{\bf Let us formulate the problem in precise terms.} The
-main objective of a radiotherapy session is to transmit the overall
-radiation dose $D_0$. How we do it can be characterized by a
-function $D(t)$ that describes how much radiation has been
-transmitted during this session by time $t$ (starting from the
+main objective of an work-out session is to do the overall exercise amount $E_0$. How we do it can be characterized by a
+function $E(t)$ that describes how much exercise has been
+done during this session by time $t$ (starting from the
 beginning of this section).
 
-We start at time $t=0$, when the dose-so-far is 0: $D(0)=0$. At
-each moment of time, we can only add more radiation, so this
-function is (non-strictly) increasing: if $t\le t'$ then $D(t)\le
-D(t')$. At the end of the session, we should have $D(t)=D_0$ -- and
+We start at time $t=0$, when the exercise-so-far is 0: $E(0)=0$. At
+each moment of time, we can only add more exercise, so this
+function is (non-strictly) increasing: if $t\le t'$ then $E(t)\le
+E(t')$. At the end of the session, we should have $E(t)=E_0$ -- and
 this amount should remain the same until the next session.
 
 Since the time until the next session -- usually, several weeks --
