@@ -135,15 +135,16 @@ main objective of a work-out session is to do the overall exercise
 amount $E_0$. How we do it can be characterized by a
 function $E(t)$ that describes how much exercise has been
 done during this session by time $t$ (starting from the
-beginning of this section).
+beginning of this session).
 
 We start at time $t=0$, when the exercise-so-far is 0: $E(0)=0$. At
 each moment of time, we can only add more exercise, so this
 function is (non-strictly) increasing: if $t\le t'$ then $E(t)\le
-E(t')$. At the end of the session, we should have $E(t)=E_0$ -- and
-this amount should remain the same until the next session.
+E(t')$. At the end of the session -- at some moment $T$ -- we should
+have $E(T)=E_0$, and this amount should remain the same until the next
+session.
 
-Since the time until the next session
+Since the time until the next session -- usually, at least a day --
 is much larger than the session's duration, it makes sense, when
 describing the current session, to ignore this future session --
 which is too far away from now -- and to simply assume that the
@@ -165,7 +166,7 @@ the largest (or the smallest) possible value. However, this is not the
 most general way of describing optimality. For example, if you have two
 different exercise amounts that have the same health benefits, it is
 reasonable to use this non-uniqueness to optimize something else: e.g.,
-minimize the possibility of other diseases. In this case, instead of the
+minimize the risk of injury. In this case, instead of the
 original single objective function $f(a)$, we have a more complicated
 scheme, when an alternative $a$ is better than an alternative $b$ if
 either $f(a)>f(b)$, or if $f(a)=f(b)$ and $g(a)<g(b)$ for some other
@@ -213,21 +214,25 @@ alternatives are different (non-strictly) increasing functions $E(t)$
 for which $E(0)=0$ and $E(t)\to E_0$ as $t\to\infty$.
 \medskip
 
-\noindent{\bf Definition 2.} {\em Let $E_0$ be a constant. By a {\em
+\noindent{\bf Definition 2.} {\em Let $E_0$ be a constant. By an {\em
 $E_0$-alternative}, we mean a (non-strictly) increasing function $E(t)$
 for which $E(0)=0$ and $E(t)\to E_0$ as $t\to\infty$.}
 \medskip
 
 \noindent{\bf Natural invariance.}
-There is no fixed unit of time relevant for this process, so it makes
-sense to require that the optimality criterion will not change if we use
-a different measuring unit to measure time.
+Within a single session, there is no fixed unit of time relevant for
+this process. The session is not tied to the clock we happen to read it
+by: what matters is how the overall amount of exercise is distributed
+across the session, not whether we describe that distribution in
+seconds, in minutes, or in any other unit. So it makes sense to require
+that the optimality criterion will not change if we use a different
+measuring unit to measure time.
 
 If we know the dependence $E(t)$ in the original scale, how will this
 dependence look like in the new scale? If we replace the original
 measuring unit by a one which is $\lambda$ times larger, then moment $t$
 in the new scale corresponds to moment $\lambda\cdot t$ in the original
-scale. For example, if we replace second with minutes -- which are 60
+scale. For example, if we replace seconds with minutes -- which are 60
 times larger, then 2 minutes in the new scale is equivalent to $2\cdot
 60=120$ seconds.
 
@@ -240,7 +245,7 @@ t)$, and we arrive at the following definition.
 \noindent{\bf Definition 3.} {\em Let $E_0$ be a real number.
 \begin{itemize}
 \item For every $\lambda>0$ and for every $E_0$-alternative $E(t)$, by a
-{\em $\lambda$-rescaling} $R_\lambda(E)$, we mean a $E_0$-alternative
+{\em $\lambda$-rescaling} $R_\lambda(E)$, we mean an $E_0$-alternative
 $E_{\rm new}(t)\stackrel{\rm def}{=}E(\lambda\cdot t).$
 \item We say that the optimality criterion of the set of all
 $E_0$-alternatives is {\em scale-invariant} if for every $\lambda>0$ and
@@ -256,14 +261,18 @@ for every two $E_0$-alternatives $a$ and $b$, we have the following:
 \medskip
 
 \noindent{\bf Proposition.} {\em Let $E_0$ be a real number, and let
-$(<,\sim)$ be a final scale-invariant optimality criterion on the set of
+$(>,\sim)$ be a final scale-invariant optimality criterion on the set of
 all $E_0$-alternatives. Then, the optimal $E_0$-alternative has the form
 $E(t)=E_0$ for all $t>0$.}
 \medskip
 
-\noindent{\bf Discussion.} This result explains the empirical fact that
-a more intense work-out session indeed leads to the best medical
-results.
+\noindent{\bf Discussion.} The optimal alternative jumps to $E_0$ right
+away: the whole work-out is done at once. No person can train that way,
+but the result still tells us which direction is better -- given a fixed
+overall amount of exercise, concentrating it beats spreading it out.
+This agrees with the empirical finding that short bursts of vigorous
+activity are more beneficial than the same overall amount distributed
+evenly.
 \medskip
 
 \noindent{\bf Proof.}
@@ -296,7 +305,7 @@ $R_\lambda(E_{\rm opt})=E_{\rm opt}$. The statement is proven.
 
 \noindent $2^\circ$. Let us now use the result from Part 1 of this proof
 to prove the Proposition, i.e., to prove that the optimal
-$E_0$-alternative has the desired flash form.
+$E_0$-alternative has the desired constant form.
 
 Indeed, the equality $R_\lambda(E_{\rm opt})=E_{\rm opt}$ means that the
 values of these two functions coincide for all $t$. By definition of
@@ -308,7 +317,7 @@ $E_{\rm opt}(s)$ attains the same constant value $E_{\rm opt}(1)$ for
 all $s>0$.
 
 In particular, for $s\to\infty$, we have $E_{\rm opt}(s)\to E_{\rm
-opt}(1)$. By definition of a $E_0$-alternative, this limit must be equal
+opt}(1)$. By definition of an $E_0$-alternative, this limit must be equal
 to $E_0$. Thus, $E_{\rm opt}(1)=E_0$ and therefore, for all $s>0$, we
 have $E_{\rm opt}(s)=E_0$.
 
