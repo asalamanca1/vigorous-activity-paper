@@ -45,34 +45,7 @@ and early death by 46%, across nearly 100,000 people over seven years.
 
 ## Conventions
 
-Never commit directly to `main`. The paper is a single 250-line file, so two people
-editing it at once will conflict — branches keep that manageable.
-
-**One branch per section**, named for the section it touches:
-
-```
-sec1-formulation       §1 Formulation of the Problem
-sec2-definitions       precise formulation, Definitions 1-2
-sec2-invariance        natural invariance, Definition 3
-sec2-proof             Proposition, proof, discussion
-frontmatter            title, authors, acknowledgments, bibliography
-```
-
-**Starting work:**
-
-```bash
-git checkout main
-git pull
-git checkout -b sec1-formulation
-```
-
-**Finishing:** push the branch, open a pull request, and let someone else read it
-before merging. Merge one branch at a time — parallel merges into the same file are
-where the conflicts come from.
-
-```bash
-git push -u origin sec1-formulation
-```
-
-If a merge conflict does appear, take it to the group chat rather than resolving it
-alone. In a LaTeX file it is easy to silently drop a paragraph.
+- Don't commit to `main` — always work on a branch
+- One branch per section: `sec1-formulation`, `sec2-definitions`, `sec2-invariance`, `sec2-proof`, `frontmatter`
+- Push the branch, open a PR, have someone read it before merging
+- Merge one branch at a time
