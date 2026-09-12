@@ -55,24 +55,41 @@
 
 \title*{Why FLASH Radiotherapy Is Efficient: A Possible Explanation}
 %\titlerunning{Game-Theoretic Approach Explains Covid-19 Variants}
-\author{Julio C. Urenda, Olga Kosheleva, Vladik Kreinovich, and Nguyen Hoang Phuong}
-\institute{Julio C. Urenda and Vladik Kreinovich \at Department of Computer Science, University of Texas at El Paso\\500 W. University,
+\author{Julio C. Urenda, Olga Kosheleva, Vladik Kreinovich, and Nguyen
+Hoang Phuong}
+\institute{Julio C. Urenda and Vladik Kreinovich \at Department of
+Computer Science, University of Texas at El Paso\\500 W. University,
 El Paso, Texas 79968, USA\\
 \email{jcurenda@utep.edu, vladik@utep.edu}\and
-Olga Kosheleva \at Department of Teacher Education, University of Texas at El Paso\\500 W. University,
+Olga Kosheleva \at Department of Teacher Education, University of Texas
+at El Paso\\500 W. University,
 El Paso, Texas 79968, USA\\
 \email{olgak@utep.edu} \and
-Nguyen Hoang Phuong \at Artificial Intelligence Division, Information Technology Faculty, Thang Long University\\Nghiem Xuan Yem
+Nguyen Hoang Phuong \at Artificial Intelligence Division, Information
+Technology Faculty, Thang Long University\\Nghiem Xuan Yem
 Road, Hoang Mai District, Hanoi, Vietnam\\
 \email{nhphuong2008@gmail.com}}
 \maketitle
 
-\abstract*{Usually, a cancer radiotherapy session lasts between 10 to 20 minutes. Technically, it is possible to
-transmit the dose faster, but traditionally, medical doctors were reluctant to do it, since they were afraid of negative effects of such a speedy treatment. Recent experiments show, however, that these fears are unfounded; moreover, transmitting the whole radiation dose in a shorter time turns out to be more beneficial for the patients. In this paper, we provide a possible geometric explanation for this empirical phenomenon.
+\abstract*{Usually, a cancer radiotherapy session lasts between 10 to 20
+minutes. Technically, it is possible to
+transmit the dose faster, but traditionally, medical doctors were
+reluctant to do it, since they were afraid of negative effects of such a
+speedy treatment. Recent experiments show, however, that these fears are
+unfounded; moreover, transmitting the whole radiation dose in a shorter
+time turns out to be more beneficial for the patients. In this paper, we
+provide a possible geometric explanation for this empirical phenomenon.
 }
 
-\abstract{Usually, a cancer radiotherapy session lasts between 10 to 20 minutes. Technically, it is possible to
-transmit the dose faster, but traditionally, medical doctors were reluctant to do it, since they were afraid of negative effects of such a speedy treatment. Recent experiments show, however, that these fears are unfounded; moreover, transmitting the whole radiation dose in a shorter time turns out to be more beneficial for the patients. In this paper, we provide a possible geometric explanation for this empirical phenomenon. }
+\abstract{Usually, a cancer radiotherapy session lasts between 10 to 20
+minutes. Technically, it is possible to
+transmit the dose faster, but traditionally, medical doctors were
+reluctant to do it, since they were afraid of negative effects of such a
+speedy treatment. Recent experiments show, however, that these fears are
+unfounded; moreover, transmitting the whole radiation dose in a shorter
+time turns out to be more beneficial for the patients. In this paper, we
+provide a possible geometric explanation for this empirical phenomenon.
+}
 
 \section{Formulation of the Problem}
 
@@ -114,7 +131,8 @@ a possible explanation for the success of FLASH radiotherapy.
 \section{Our Explanation}
 
 \noindent{\bf Let us formulate the problem in precise terms.} The
-main objective of a work-out session is to do the overall exercise amount $E_0$. How we do it can be characterized by a
+main objective of a work-out session is to do the overall exercise
+amount $E_0$. How we do it can be characterized by a
 function $E(t)$ that describes how much exercise has been
 done during this session by time $t$ (starting from the
 beginning of this section).
@@ -141,16 +159,39 @@ Informally, we should select the best of these functions, the
 question is how we describe ``the best'' in precise terms.
 \medskip
 
-\noindent{\bf How to describe ``the best'' in precise terms: general case.} Usually, ``the best'' means that some objective function attains the largest (or the smallest) possible value. However, this is not the most general way of describing optimality. For example, if you have two different exercise amounts that have the same health benefits, it is reasonable to use this non-uniqueness to optimize something else: e.g., minimize the possibility of other diseases. In this case, instead of the original single objective function $f(a)$, we have a more complicated scheme, when an alternative $a$ is better than an alternative $b$ if either $f(a)>f(b)$, or if $f(a)=f(b)$ and $g(a)<g(b)$ for some other function $g(a)$.
+\noindent{\bf How to describe ``the best'' in precise terms: general
+case.} Usually, ``the best'' means that some objective function attains
+the largest (or the smallest) possible value. However, this is not the
+most general way of describing optimality. For example, if you have two
+different exercise amounts that have the same health benefits, it is
+reasonable to use this non-uniqueness to optimize something else: e.g.,
+minimize the possibility of other diseases. In this case, instead of the
+original single objective function $f(a)$, we have a more complicated
+scheme, when an alternative $a$ is better than an alternative $b$ if
+either $f(a)>f(b)$, or if $f(a)=f(b)$ and $g(a)<g(b)$ for some other
+function $g(a)$.
 
-If this more complex scheme still selects several alternatives, we can use this non-uniqueness to optimize something else, etc., until we reach the final optimality criterion in which we have only one optimal alternative.
+If this more complex scheme still selects several alternatives, we can
+use this non-uniqueness to optimize something else, etc., until we reach
+the final optimality criterion in which we have only one optimal
+alternative.
 
-The only thing we can say about such more general optimization settings is that we should be able, for any two alternatives $a$ and $b$, to decide whether $a$ is better than $b$ (we will denote it by $a>b$), or $b$ better than $a$ ($b>a$), or $a$ and $b$ have the same quality (we will denote it by $a\sim b$). These relations $a>b$ and $a\sim b$ should satisfy natural consistency requirements: e.g., if $a$ is better than $b$ and $b$ is better than $c$, then $a$ should be better than $c$. Thus, we arrive at the following definition.
+The only thing we can say about such more general optimization settings
+is that we should be able, for any two alternatives $a$ and $b$, to
+decide whether $a$ is better than $b$ (we will denote it by $a>b$), or
+$b$ better than $a$ ($b>a$), or $a$ and $b$ have the same quality (we
+will denote it by $a\sim b$). These relations $a>b$ and $a\sim b$ should
+satisfy natural consistency requirements: e.g., if $a$ is better than
+$b$ and $b$ is better than $c$, then $a$ should be better than $c$.
+Thus, we arrive at the following definition.
 \medskip
 
-\noindent{\bf Definition 1.} {\em Let $A$ be a set. Its elements will be called {\em alternatives}.
+\noindent{\bf Definition 1.} {\em Let $A$ be a set. Its elements will be
+called {\em alternatives}.
 \begin{itemize}
-\item By an {\em optimality criterion}, we mean a pair of binary relations $\langle >,\sim\rangle$ that satisfy the following conditions for all $a$, $b$, and $c$:
+\item By an {\em optimality criterion}, we mean a pair of binary
+relations $\langle >,\sim\rangle$ that satisfy the following conditions
+for all $a$, $b$, and $c$:
 \begin{itemize}
 \item if $a>b$ and $b>c$, then $a>c$;
 \item if $a>b$ and $b\sim c$, then $a>c$;
@@ -158,29 +199,52 @@ The only thing we can say about such more general optimization settings is that 
 \item if $a\sim b$ and $b\sim c$, then $a\sim c$;
 \item if $a>b$, then we cannot have $a\sim b$.
 \end{itemize}
-\item We say that an alternative $a_{\rm opt}$ is {\em optimal} with respect to the optimality criterion $\langle >,\sim\rangle$ if for every $a\in A$, we have either $a_{\rm opt}>a$ or $a_{\rm opt}\sim a$.
-\item We say that the optimality criterion is {\em final} if there exists exactly one alternative which is optimal with respect to this criterion.
+\item We say that an alternative $a_{\rm opt}$ is {\em optimal} with
+respect to the optimality criterion $\langle >,\sim\rangle$ if for every
+$a\in A$, we have either $a_{\rm opt}>a$ or $a_{\rm opt}\sim a$.
+\item We say that the optimality criterion is {\em final} if there
+exists exactly one alternative which is optimal with respect to this
+criterion.
 \end{itemize}}
 \medskip
 
-\noindent{\bf What are alternatives in our case.} In our case, alternatives are different (non-strictly) increasing functions $E(t)$ for which $E(0)=0$ and $E(t)\to E_0$ as $t\to\infty$.
+\noindent{\bf What are alternatives in our case.} In our case,
+alternatives are different (non-strictly) increasing functions $E(t)$
+for which $E(0)=0$ and $E(t)\to E_0$ as $t\to\infty$.
 \medskip
 
-\noindent{\bf Definition 2.} {\em Let $E_0$ be a constant. By a {\em $E_0$-alternative}, we mean a (non-strictly) increasing function $E(t)$ for which $E(0)=0$ and $E(t)\to E_0$ as $t\to\infty$.}
+\noindent{\bf Definition 2.} {\em Let $E_0$ be a constant. By a {\em
+$E_0$-alternative}, we mean a (non-strictly) increasing function $E(t)$
+for which $E(0)=0$ and $E(t)\to E_0$ as $t\to\infty$.}
 \medskip
 
 \noindent{\bf Natural invariance.}
-There is no fixed unit of time relevant for this process, so it makes sense to require that the optimality criterion will not change if we use a different measuring unit to measure time.
+There is no fixed unit of time relevant for this process, so it makes
+sense to require that the optimality criterion will not change if we use
+a different measuring unit to measure time.
 
-If we know the dependence $E(t)$ in the original scale, how will this dependence look like in the new scale? If we replace the original measuring unit by a one which is $\lambda$ times larger, then moment $t$ in the new scale corresponds to moment $\lambda\cdot t$ in the original scale. For example, if we replace second with minutes -- which are 60 times larger, then 2 minutes in the new scale is equivalent to $2\cdot 60=120$ seconds.
+If we know the dependence $E(t)$ in the original scale, how will this
+dependence look like in the new scale? If we replace the original
+measuring unit by a one which is $\lambda$ times larger, then moment $t$
+in the new scale corresponds to moment $\lambda\cdot t$ in the original
+scale. For example, if we replace second with minutes -- which are 60
+times larger, then 2 minutes in the new scale is equivalent to $2\cdot
+60=120$ seconds.
 
-In general, the value $E_{\rm new}(t)$ corresponding to moment $t$ in the new scale is thus equal to the value $E(\lambda\cdot t)$ when time is described in the original scale. Thus, $E_{\rm new}(t)=E(\lambda\cdot t)$, and we arrive at the following definition.
+In general, the value $E_{\rm new}(t)$ corresponding to moment $t$ in
+the new scale is thus equal to the value $E(\lambda\cdot t)$ when time
+is described in the original scale. Thus, $E_{\rm new}(t)=E(\lambda\cdot
+t)$, and we arrive at the following definition.
 \medskip
 
 \noindent{\bf Definition 3.} {\em Let $E_0$ be a real number.
 \begin{itemize}
-\item For every $\lambda>0$ and for every $E_0$-alternative $E(t)$, by a {\em $\lambda$-rescaling} $R_\lambda(E)$, we mean a $E_0$-alternative $E_{\rm new}(t)\stackrel{\rm def}{=}E(\lambda\cdot t).$
-\item We say that the optimality criterion of the set of all $E_0$-alternatives is {\em scale-invariant} if for every $\lambda>0$ and for every two $E_0$-alternatives $a$ and $b$, we have the following:
+\item For every $\lambda>0$ and for every $E_0$-alternative $E(t)$, by a
+{\em $\lambda$-rescaling} $R_\lambda(E)$, we mean a $E_0$-alternative
+$E_{\rm new}(t)\stackrel{\rm def}{=}E(\lambda\cdot t).$
+\item We say that the optimality criterion of the set of all
+$E_0$-alternatives is {\em scale-invariant} if for every $\lambda>0$ and
+for every two $E_0$-alternatives $a$ and $b$, we have the following:
 \begin{itemize}
 \item if $a>b$, then $R_\lambda(a)>R_\lambda(b)$, and
 \item if $a\sim b$, then $R_\lambda(a)\sim R_\lambda(b)$.
@@ -191,29 +255,62 @@ In general, the value $E_{\rm new}(t)$ corresponding to moment $t$ in the new sc
 \noindent{\bf Main result.} Now, we are ready to formulate our main result.
 \medskip
 
-\noindent{\bf Proposition.} {\em Let $E_0$ be a real number, and let $(<,\sim)$ be a final scale-invariant optimality criterion on the set of all $E_0$-alternatives. Then, the optimal $E_0$-alternative has the form $E(t)=E_0$ for all $t>0$.}
+\noindent{\bf Proposition.} {\em Let $E_0$ be a real number, and let
+$(<,\sim)$ be a final scale-invariant optimality criterion on the set of
+all $E_0$-alternatives. Then, the optimal $E_0$-alternative has the form
+$E(t)=E_0$ for all $t>0$.}
 \medskip
 
-\noindent{\bf Discussion.} This result explains the empirical fact that a more intense work-out session indeed leads to the best medical results.
+\noindent{\bf Discussion.} This result explains the empirical fact that
+a more intense work-out session indeed leads to the best medical
+results.
 \medskip
 
 \noindent{\bf Proof.}
 \medskip
 
-\noindent $1^\circ$. Let us first prove that for every final scale-invariant optimality criterion on the set of all $E_0$-alternatives, the optimal $E_0$-alternative $E_{\rm opt}$ is itself scale-invariant, i.e., $R_\lambda(E_{\rm opt})=E_{\rm opt}$ for all $\lambda>0$.
+\noindent $1^\circ$. Let us first prove that for every final
+scale-invariant optimality criterion on the set of all
+$E_0$-alternatives, the optimal $E_0$-alternative $E_{\rm opt}$ is
+itself scale-invariant, i.e., $R_\lambda(E_{\rm opt})=E_{\rm opt}$ for
+all $\lambda>0$.
 
-Indeed, by definition, the fact that $E_{\rm opt}$ is optimal means that for every $E_0$-alternative $E$, we have either $E_{\rm opt}>E$ or $E_{\rm opt}\sim E$. This is true for every $E_0$-alternative $E$, thus, this property holds for $R_{\lambda^{-1}}(E)$, i.e., we have either $E_{\rm opt}>R_{\lambda^{-1}}(E)$ or $E_{\rm opt}\sim E_{\lambda^{-1}}(E)$.
+Indeed, by definition, the fact that $E_{\rm opt}$ is optimal means that
+for every $E_0$-alternative $E$, we have either $E_{\rm opt}>E$ or
+$E_{\rm opt}\sim E$. This is true for every $E_0$-alternative $E$, thus,
+this property holds for $R_{\lambda^{-1}}(E)$, i.e., we have either
+$E_{\rm opt}>R_{\lambda^{-1}}(E)$ or $E_{\rm opt}\sim
+E_{\lambda^{-1}}(E)$.
 
-Since the optimality criterion is scale-invariant, we can conclude that either $R_\lambda(E_{\rm opt})>E_\lambda(R_{\lambda^{-1}}(E))=E$ or $R_\lambda(E_{\rm opt})>R_\lambda(R_{\lambda^{-1}}(E))=E$. This is true for all $E_0$-alternatives $E$. Thus, by definition of optimality, this means that the $E_0$-alternative $R_\lambda(E_{\rm opt})$ is also optimal.
+Since the optimality criterion is scale-invariant, we can conclude that
+either $R_\lambda(E_{\rm opt})>E_\lambda(R_{\lambda^{-1}}(E))=E$ or
+$R_\lambda(E_{\rm opt})>R_\lambda(R_{\lambda^{-1}}(E))=E$. This is true
+for all $E_0$-alternatives $E$. Thus, by definition of optimality, this
+means that the $E_0$-alternative $R_\lambda(E_{\rm opt})$ is also
+optimal.
 
-However, we assumed that our optimality criterion is final. This means that there is only one optimal $E_0$-alternative, and thus, $R_\lambda(E_{\rm opt})=E_{\rm opt}$. The statement is proven.
+However, we assumed that our optimality criterion is final. This means
+that there is only one optimal $E_0$-alternative, and thus,
+$R_\lambda(E_{\rm opt})=E_{\rm opt}$. The statement is proven.
 \medskip
 
-\noindent $2^\circ$. Let us now use the result from Part 1 of this proof to prove the Proposition, i.e., to prove that the optimal $E_0$-alternative has the desired flash form.
+\noindent $2^\circ$. Let us now use the result from Part 1 of this proof
+to prove the Proposition, i.e., to prove that the optimal
+$E_0$-alternative has the desired flash form.
 
-Indeed, the equality $R_\lambda(E_{\rm opt})=E_{\rm opt}$ means that the values of these two functions coincide for all $t$. By definition of $\lambda$-rescaling, this means that for every $t$ and every $\lambda>0$, we have $E_{\rm opt}(\lambda\cdot t)=E_{\rm opt}(t)$. In particular, by taking $\lambda=s>0$ and $t=1$, we conclude that for every $s>0$, we have $E_{\rm opt}(s)=E_{\rm opt}(1)$. Thus, the function $E_{\rm opt}(s)$ attains the same constant value $E_{\rm opt}(1)$ for all $s>0$.
+Indeed, the equality $R_\lambda(E_{\rm opt})=E_{\rm opt}$ means that the
+values of these two functions coincide for all $t$. By definition of
+$\lambda$-rescaling, this means that for every $t$ and every
+$\lambda>0$, we have $E_{\rm opt}(\lambda\cdot t)=E_{\rm opt}(t)$. In
+particular, by taking $\lambda=s>0$ and $t=1$, we conclude that for
+every $s>0$, we have $E_{\rm opt}(s)=E_{\rm opt}(1)$. Thus, the function
+$E_{\rm opt}(s)$ attains the same constant value $E_{\rm opt}(1)$ for
+all $s>0$.
 
-In particular, for $s\to\infty$, we have $E_{\rm opt}(s)\to E_{\rm opt}(1)$. By definition of a $E_0$-alternative, this limit must be equal to $E_0$. Thus, $E_{\rm opt}(1)=E_0$ and therefore, for all $s>0$, we have $E_{\rm opt}(s)=E_0$.
+In particular, for $s\to\infty$, we have $E_{\rm opt}(s)\to E_{\rm
+opt}(1)$. By definition of a $E_0$-alternative, this limit must be equal
+to $E_0$. Thus, $E_{\rm opt}(1)=E_0$ and therefore, for all $s>0$, we
+have $E_{\rm opt}(s)=E_0$.
 
 The Proposition is proven.
 
@@ -238,7 +335,9 @@ future'', {\it Frontiers in Oncology}, 2021, Vol. 11, Paper 644400.
 
 \bibitem{Montay 2021}
 P.~Montay-Gruel, M.~M.~Acharya, O.~Gon\c{c}alves Jorge, B.~Petit,
-I.~G.~Petridis, P.~Fuchs, R.~Leavitt, K.~Petersson, M.~Gondr\'e, J.~Ollivier, R.~Moeckli, F.~Bochud, C.~Bailat, J.~Bourhis, J.~F.~Germond,
+I.~G.~Petridis, P.~Fuchs, R.~Leavitt, K.~Petersson, M.~Gondr\'e,
+J.~Ollivier, R.~Moeckli, F.~Bochud, C.~Bailat, J.~Bourhis,
+J.~F.~Germond,
 C.~L.~Limoli, M.~C.~Vozenin, ``Hypofractionated FLASH-RT
 as an effective treatment against Glioblastoma that reduces
 neurocognitive side effects in mice'', {\it Clinical Cancer
