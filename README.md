@@ -53,3 +53,9 @@ See [SETUP.md](SETUP.md) for installing TeX and building the paper.
 - One branch per section: `sec1-formulation`, `sec2-definitions`, `sec2-invariance`, `sec2-proof`, `frontmatter`
 - Push the branch, open a PR, have someone read it before merging
 - Merge one branch at a time
+
+## Authors and Acknowledgements
+
+Anali Bailey, Noah Ortega, Andre Salamanca, Joseth Valdez
+
+CS 4365/5354 Deep Learning Demystified 
